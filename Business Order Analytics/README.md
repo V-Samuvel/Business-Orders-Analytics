@@ -65,18 +65,18 @@ Business-Orders-Analytics/
 ├── Dataset/
 │   └── Data Source.xlsx
 └── Screenshots/
-    └── P1.PNG
+    └── P1.png
 ```
 
 ## Dashboard Preview
 
-![Business Orders Analytics Dashboard](Screenshorts/P1.PNG)
+![Business Orders Analytics Dashboard](Screenshorts/P1.png)
 
 ## Files Included
 
 -   **Power BI report:** `Orders Dashboard.pbix`
 -   **Source dataset:** `Dataset/Data Source.xlsx`
--   **Dashboard preview:** `Screenshots/P1.PNG`
+-   **Dashboard preview:** `Screenshots/P1.png`
 
 ## How to Use
 
