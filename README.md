@@ -70,7 +70,7 @@ Business-Orders-Analytics/
 
 ## Dashboard Preview
 
-![Business Orders Analytics](Screenshorts/P1.png)
+![Business Order Analytics](Screenshorts/P1.png)
 
 ## Files Included
 
