@@ -99,10 +99,14 @@ geographic, product, and transaction fields, including:
 -   Product ID, Category, Sub-Category, and Product Name
 -   Sales, Quantity, Discount, and Profit
 
-## Author
+## 👨‍💻 Author
 
-**Samuvel V**
+**Samuvel Vincent**
 
-------------------------------------------------------------------------
+Aspiring Data Analyst
 
-*Created with Microsoft Power BI.*
+**Skills:** Power BI | SQL | Excel | Python | Data Analytics
+
+---
+
+## ⭐ If you found this project helpful, consider giving it a star!
